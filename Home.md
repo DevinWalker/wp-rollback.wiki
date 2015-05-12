@@ -23,6 +23,6 @@ You should not use WPRollback on a live site without first having tested the rol
 You should also keep in mind that many plugins and themes push security updates out and that running an older version can make your site vulnerable. Typically, if you see a plugin that has a third decimal point, that is often considered a security update. For example, a version number of 1.0 is a stable version. But 1.0.1 would be a security update. So if you need to rollback from 1.2, we would suggest you rollback to 1.0.1 and *NOT* 1.0. Also keep in mind that this is a versioning convention, but it is not mandated by the WordPress.org Repository and plugin and theme authors can version their code with any convention they like.
 
 ## Wiki Table of Contents
-1. Rolling Back Plugins
+1. [Rolling Back Plugins](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Plugins)
 2. Rolling Back Themes
 3. FAQ
