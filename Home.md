@@ -1,6 +1,12 @@
+![WP Rollback Documentation](https://wordimpress.com/github/wprb/images/wprb-documentation-banner.jpg)
 # Welcome to the WP-Rollback wiki!
 
 The WPRollback Wiki is intended to provide a basic walkthrough of how to use the plugin for end users. This is not a technical manual, though in the future there might be documentation on how premium plugin/theme authors can also take advantage of WPRollback. 
+
+## Wiki Table of Contents
+1. [Rolling Back Plugins](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Plugins)
+2. [Rolling Back Themes](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Themes)
+3. FAQ
 
 ## WPRollback's Purpose
 WPRollback is intended to help WordPress users have a simple way to manage the versions of their plugins and themes. Many users express frustration at not being able to easily revert back to a previous version of a plugin or theme when they find that the update creates problems for them for one reason or another.
@@ -21,8 +27,3 @@ You should not use WPRollback on a live site without first having tested the rol
 
 ## A Note About Security Releases
 You should also keep in mind that many plugins and themes push security updates out and that running an older version can make your site vulnerable. Typically, if you see a plugin that has a third decimal point, that is often considered a security update. For example, a version number of 1.0 is a stable version. But 1.0.1 would be a security update. So if you need to rollback from 1.2, we would suggest you rollback to 1.0.1 and *NOT* 1.0. Also keep in mind that this is a versioning convention, but it is not mandated by the WordPress.org Repository and plugin and theme authors can version their code with any convention they like.
-
-## Wiki Table of Contents
-1. [Rolling Back Plugins](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Plugins)
-2. Rolling Back Themes
-3. FAQ
