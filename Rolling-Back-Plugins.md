@@ -13,10 +13,9 @@ Now you're on the Rollback page.
 
 ![The WPRollback Screen](https://wordimpress.com/github/wprb/images/wprb-rollback-screen.jpg)
 
-As you can see, the various versions available to you are listed with radio buttons. The version you have installed will be selected automatically and you'll see the words "Installed version" next to the version number. At this point the "Rollback" button is disabled because you cannot "rollback" to the version that is already installed. If you were to hit the "Rollback" button now, you would see an alert that says:
-`This version is already installed, please choose another version to rollback to.`
+As you can see, the various versions available to you are listed with radio buttons. Next to the version you currently have installed you'll see the words "Installed version". At this point no versions are selected and the "Rollback" button is disabled.
 
-Once you select a different version -- either an older or newer version -- the "Rollback" button will darken and become available. Click on the "Rollback" button and you'll see the Rollback Modal.
+Once you select a different version -- either an older or newer version -- the "Rollback" button will darken and become available. Click on the "Rollback" button and you'll see the Rollback Modal. Note that you can actually select the version you currently have installed. Perhaps you've made changes to the plugin (not best practice, but it happens) and you want to reset the plugin to the default settings -- this is how you could do that.
 
 ## 3. Review and Confirm the Rollback
 Now you should see the Rollback modal pop-up:
@@ -33,4 +32,3 @@ Next you will see a screen that should be familiar. It is the standard plugin up
 ![The WPRollback Modal Pop-up](https://wordimpress.com/github/wprb/images/wprb-plugin-updated.jpg)
 
 WPRollback uses the same functionality of the standard WordPress Core plugin updater to deactivate and uninstall the current version, then fetch the version you asked for, download it, and activate it (if you choose). There is no special trickery involved. We pride ourselves on extending the natural functions of WordPress, not hacking it to be something totally different.
-
