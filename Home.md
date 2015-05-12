@@ -6,7 +6,7 @@ The WPRollback Wiki is intended to provide a basic walkthrough of how to use the
 ## Wiki Table of Contents
 1. [Rolling Back Plugins](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Plugins)
 2. [Rolling Back Themes](https://github.com/WordImpress/WP-Rollback/wiki/Rolling-Back-Themes)
-3. FAQ
+3. [FAQ](https://github.com/WordImpress/WP-Rollback/wiki/Frequently-Asked-Questions)
 
 ## WPRollback's Purpose
 WPRollback is intended to help WordPress users have a simple way to manage the versions of their plugins and themes. Many users express frustration at not being able to easily revert back to a previous version of a plugin or theme when they find that the update creates problems for them for one reason or another.
