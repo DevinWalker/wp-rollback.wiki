@@ -1,4 +1,4 @@
-![WP Rollback Documentation](https://wordimpress.com/github/wprb/images/wprb-documentation-banner.jpg)
+![WP Rollback Documentation](https://impress.org/github/wp-rollback/plugin-banner.png)
 # Welcome to the WP-Rollback wiki!
 
 The WP Rollback Wiki is intended to provide a basic walkthrough of how to use the plugin for end users. This is not a technical manual, though in the future there might be documentation on how premium plugin/theme authors can also take advantage of WP Rollback. 
@@ -18,7 +18,7 @@ Users are expected to either:
 3. Or just cry help and hope that someone, somewhere hears them.
 
 ### But life WITH WP Rollback
-Now if a plugin or theme creates unforseen issues, you can simply choose the previous version from a list, hit confirm and you're back to the comfy comforts of the previous version.
+Now if a plugin or theme creates unforeseen issues, you can simply choose the previous version from a list, hit confirm and you're back to the comfy comforts of the previous version.
 
 ## What WPRB is NOT Intended to Do
 You should not use WP Rollback on a live site without first having tested the rollback locally, or on a staging environment. It is very likely that if you roll back to a previous version that is not supported by your version of WordPress that you *WILL* have problems. 
