@@ -5,14 +5,14 @@ The rollback experience for Themes in WP Rollback was designed to be as integrat
 When choosing a new theme, the first place you navigate to is "Appearance > Themes". Then, if you wanted to browse through your currently installed themes you would hover over one and then click "Theme Details". The same is true when you want to rollback a theme version. 
 
 Once you click "Theme Details" you are presented with a modal popup. At the bottom of the popup are several tools available to you to manage your themes, like "Activate", "Live Preview" and "Delete". Now, with WP Rollback, you also will see the "Rollback" button in the bottom right hand side of the modal.
-![The WP Rollback Themes Rollback Button](https://wordimpress.com/github/wprb/images/wprb-themes-rollback-button.png)
+![The WP Rollback Themes Rollback Button](https://impress.org/github/wp-rollback/wprb-themes-rollback-button.jpg)
 
 Click there and you'll be taken to the next screen.
 
 ## 2. Find the version you want to Rollback to
 Now you're on the Rollback page.
 
-![The WP Rollback Page for Themes](https://wordimpress.com/github/wprb/images/wprb-themes-rollback-menu.png)
+![The WP Rollback Page for Themes](https://impress.org/github/wp-rollback/wprb-themes-rollback-menu.jpg)
 
 As you can see, the various versions of the theme available to you are listed with radio buttons. Next to the version you currently have installed you'll see the words "Installed version". At this point no versions are selected and the "Rollback" button is disabled.
 
@@ -23,7 +23,7 @@ Click on the "Rollback" button and you'll see the Rollback Modal.
 ## 3. Review and Confirm the Rollback
 Now you should see the Rollback modal pop-up:
 
-![The WP Rollback Themes Modal Pop-up](https://wordimpress.com/github/wprb/images/wprb-themes-rollback-modal.png)
+![The WP Rollback Themes Modal Pop-up](https://impress.org/github/wp-rollback/wprb-themes-rollback-modal.jpg)
 
 Here you can review the rollback you are about to perform. You will also see a notice reminding you -- yet again -- that proper backups are really, **REALLY** important.
 
@@ -32,6 +32,6 @@ If you are prepared to Rollback, hit the "Rollback" button and your Rollback wil
 ## 4. Your Theme is Rolled Back
 Next you will see a screen that should be familiar. It is the standard theme update screen. The difference here is that your theme is being "updated" to the version you designated. 
 
-![The WP Rollback Theme Updated Screen](https://wordimpress.com/github/wprb/images/wprb-themes-updated.png)
+![The WP Rollback Theme Updated Screen](https://impress.org/github/wp-rollback/wprb-themes-updated.jpg)
 
 WP Rollback uses the same functionality of the standard WordPress Core theme updater to deactivate and uninstall the current version, then fetch the version you asked for, download it, and activate it (if you choose). There is no special trickery involved. We pride ourselves on extending the natural functions of WordPress, not hacking it to be something totally different.
