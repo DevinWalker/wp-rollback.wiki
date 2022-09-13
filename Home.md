@@ -1,4 +1,3 @@
-![WP Rollback Documentation](https://impress.org/github/wp-rollback/plugin-banner.png)
 # Welcome to the WP-Rollback wiki!
 
 The WP Rollback Wiki is intended to provide a basic walkthrough of how to use the plugin for end users. This is not a technical manual, though in the future there might be documentation on how premium plugin/theme authors can also take advantage of WP Rollback. 
